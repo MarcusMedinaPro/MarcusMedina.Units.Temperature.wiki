@@ -1,6 +1,6 @@
 # Advanced Usage
 
-Most of what there is to know about `MarcusMedina.Units.Temperature` lives on the [API Reference](API-Reference) page. This page covers the parts that go beyond simple creation and conversion — mainly the consequences of temperature being an *affine* scale rather than a purely multiplicative one.
+Most of what there is to know about `MarcusMedina.Units.Temperature` lives on the [API Reference](API-Overview) page. This page covers the parts that go beyond simple creation and conversion — mainly the consequences of temperature being an *affine* scale rather than a purely multiplicative one.
 
 ## Why `+` is `[Obsolete]`
 
